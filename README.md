@@ -36,12 +36,6 @@ Separate Admin and Employee panels for attendance, clock in/out, breaks, tasks, 
 
 ---
 
-## 🌐 Portfolio
-
-[View My Portfolio](https://kajolmehra.vercel.app/)
-
----
-
 ## 🤝 Available For
 
 Full Stack Development • Laravel • React.js • Node.js • Admin Dashboards • REST APIs • Existing Application Improvements
